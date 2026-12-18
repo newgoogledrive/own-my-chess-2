@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Randomized Chess</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="game-shell">
+      <section class="intro">
+        <p class="eyebrow">A strange game of chess</p>
+        <h1>Randomized Chess</h1>
+        <p>
+          Every piece is randomly assigned a role and shuffled across the two
+          ranks. The only rule: each side keeps one king.
+        </p>
+        <button id="randomize" type="button">Randomize board</button>
+      </section>
+
+      <section class="game" aria-label="Randomized chess game">
+        <div class="status-row">
+          <span id="turn" class="turn-badge">White to move</span>
+          <span id="status" role="status">Choose a piece</span>
+        </div>
+        <div id="board" class="board" role="grid" aria-label="Chess board"></div>
+      </section>
+
+      <aside class="sidebar">
+        <h2>How it works</h2>
+        <ul>
+          <li>Every side gets 16 randomly typed pieces.</li>
+          <li>Pieces are shuffled across the first two ranks.</li>
+          <li>Movement follows normal chess rules.</li>
+          <li>Pawns promote to queens at the far edge.</li>
+        </ul>
+        <h2>Move log</h2>
+        <ol id="move-log" class="move-log">
+          <li class="empty">No moves yet</li>
+        </ol>
+      </aside>
+    </main>
+
+    <script type="module" src="src/app.js"></script>
+  </body>
+</html>
